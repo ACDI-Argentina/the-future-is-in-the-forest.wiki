@@ -1,1 +1,1 @@
-Welcome to the the-future-is-in-the-forest wiki!
+# The Future is in the Forest
